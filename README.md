@@ -10,11 +10,8 @@
 现在将我的版本分享给大家（不敢说有多好，但是起码看起来有一个游戏程序的样子）。
 
 ## 效果展示：
-* 改进后的效果
-![](doc/win.gif)
-![](doc/lose.gif)
-* 原作者的效果(没有任何页面，只有一个imshow)
-![](doc/03_game_rps.gif)
+* 改进后的效果![](doc/win.gif)![](doc/lose.gif)
+* 原作者的效果(没有任何页面，只有一个imshow)![](doc/03_game_rps.gif)
 
 ## Installation
 * 按照终端或environment文件提示下载python的各种包。
